@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto - TODODONTO</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- ICONOS -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+
+
+    <!-- ========================= -->
+    <!-- HEADER -->
+    <!-- ========================= -->
+
+    <header>
+
+        <div class="top-bar"></div>
+
+        <div class="logo-contenedor">
+
+            <h1>TODODONTO</h1>
+
+
+
+            <!-- CARRITO -->
+
+            <div class="carrito" id="abrir-carrito">
+
+                <i class="fa-solid fa-bag-shopping"></i>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- MENU -->
+
+        <nav>
+
+            <a href="index.html">INICIO</a>
+
+            <a href="catalogo.html">CATÁLOGO</a>
+
+            <a href="nosotros.html">NOSOTROS</a>
+
+            <a href="contacto.html">CONTACTO</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- ========================= -->
+    <!-- OVERLAY -->
+    <!-- ========================= -->
+
+    <div class="overlay" id="overlay"></div>
+
+
+<!-- ========================= -->
+<!-- CARRITO -->
+<!-- ========================= -->
+
+<div class="sidebar-carrito"
+id="sidebar-carrito">
+
+    <div class="top-carrito">
+
+        <h2>Tu carrito</h2>
+
+        <button id="cerrar-carrito">
+
+            ✕
+
+        </button>
+
+    </div>
+
+    <!-- PRODUCTOS -->
+
+    <div id="contenedor-carrito"></div>
+
+    <!-- TOTAL -->
+
+    <div class="total-carrito">
+
+        <h3>
+
+            <span>Subtotal</span>
+
+            <span id="total-precio">
+
+                S/. 0
+
+            </span>
+
+        </h3>
+
+        <button id="btn-finalizar"
+        class="btn-checkout">
+
+            Finalizar compra
+
+        </button>
+
+    </div>
+
+</div>
+
+    <!-- ========================= -->
+    <!-- CONTACTO -->
+    <!-- ========================= -->
+
+    <section class="contacto-layout">
+
+
+
+        <!-- MAPA -->
+
+        <div class="mapa-lado">
+
+            <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.796659146718!2d-79.88782542518264!3d-6.79457846645115!2m3!1f0!2f0!3f0!3m2!1i1024!1i768!4f13.1!3m3!1m2!1s0x904cef982eb8e551%3A0x21bda85353b96522!2sUniversidad%20Se%C3%B1or%20de%20Sip%C3%A1n!5e0!3m2!1ses-419!2spe!4v1778481397916!5m2!1ses-419!2spe"
+            allowfullscreen=""
+            loading="lazy">
+            </iframe>
+
+        </div>
+
+
+
+        <!-- INFO -->
+
+        <div class="contacto-premium">
+
+            <h1>TIENDAS</h1>
+
+
+
+            <!-- CHICLAYO -->
+
+            <div class="bloque-contacto">
+
+                <h2>CHICLAYO</h2>
+
+                <p>Universidad Señor de Sipán</p>
+
+            </div>
+
+
+
+            <div class="bloque-contacto">
+
+                <h3>TELÉFONO</h3>
+
+                <p>920136400</p>
+
+            </div>
+
+
+
+            <!-- REDES -->
+
+            <div class="texto-redes">
+
+                Síguenos en todas nuestras redes sociales
+
+            </div>
+
+
+
+            <div class="contacto-redes">
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- FOOTER -->
+    <!-- ========================= -->
+
+    <footer>
+
+        <div class="footer-contenedor">
+
+
+
+            <div class="footer-box">
+
+                <h2>TODODONTO</h2>
+
+                <p>
+                    Productos odontológicos premium para clínicas,
+                    doctores y estudiantes.
+                </p>
+
+            </div>
+
+
+
+            <div class="footer-box">
+
+                <h3>NAVEGACIÓN</h3>
+
+                <a href="index.html">Inicio</a>
+
+                <a href="catalogo.html">Catálogo</a>
+
+                <a href="nosotros.html">Nosotros</a>
+
+                <a href="contacto.html">Contacto</a>
+
+            </div>
+
+
+
+            <div class="footer-box">
+
+                <h3>CONTACTO</h3>
+
+                <p>920136400</p>
+
+                <p>Chiclayo, Perú</p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 TODODONTO - Todos los derechos reservados
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- ========================= -->
+    <!-- WHATSAPP FIJO -->
+    <!-- ========================= -->
+
+    <a href="https://wa.me/51920136400"
+class="whatsapp-float"
+target="_blank">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+
+
+    <!-- JS -->
+
+    
+<script>
+
+// CARRITO
+
+const abrirCarrito =
+document.getElementById("abrir-carrito");
+
+const sidebarCarrito =
+document.getElementById("sidebar-carrito");
+
+const cerrarCarrito =
+document.getElementById("cerrar-carrito");
+
+const overlay =
+document.getElementById("overlay");
+
+const contenedorCarrito =
+document.getElementById("contenedor-carrito");
+
+const totalPrecio =
+document.getElementById("total-precio");
+
+
+
+// ABRIR
+
+abrirCarrito.addEventListener("click", () => {
+
+    sidebarCarrito.classList.add("activo");
+
+    overlay.classList.add("activo");
+});
+
+
+
+// CERRAR
+
+cerrarCarrito.addEventListener("click", () => {
+
+    sidebarCarrito.classList.remove("activo");
+
+    overlay.classList.remove("activo");
+});
+
+
+
+// OVERLAY
+
+overlay.addEventListener("click", () => {
+
+    sidebarCarrito.classList.remove("activo");
+
+    overlay.classList.remove("activo");
+});
+
+
+
+// LOCAL STORAGE
+
+let carrito =
+JSON.parse(localStorage.getItem("carrito")) || [];
+
+
+
+// CONTADOR
+
+const numeroCarrito =
+document.createElement("span");
+
+numeroCarrito.classList.add("contador-carrito");
+
+abrirCarrito.appendChild(numeroCarrito);
+
+
+
+// ACTUALIZAR
+
+function actualizarCarrito(){
+
+    contenedorCarrito.innerHTML = "";
+
+    let total = 0;
+
+    numeroCarrito.innerText =
+    carrito.length;
+
+    carrito.forEach((producto, index) => {
+
+        total += producto.precio;
+
+        const item =
+        document.createElement("div");
+
+        item.classList.add("item-carrito");
+
+        item.innerHTML = `
+
+            <img src="${producto.imagen}">
+
+            <div class="info-item">
+
+                <h4>${producto.nombre}</h4>
+
+                <p>S/. ${producto.precio}</p>
+
+            </div>
+
+            <button class="eliminar"
+            onclick="eliminarProducto(${index})">
+
+                <i class="fa-solid fa-trash"></i>
+
+            </button>
+
+        `;
+
+        contenedorCarrito.appendChild(item);
+    });
+
+    totalPrecio.innerText =
+    "S/. " + total;
+}
+
+
+
+// ELIMINAR
+
+function eliminarProducto(index){
+
+    carrito.splice(index, 1);
+
+    localStorage.setItem(
+
+        "carrito",
+
+        JSON.stringify(carrito)
+    );
+
+    actualizarCarrito();
+}
+
+
+
+// FINALIZAR
+
+const btnFinalizar =
+document.getElementById("btn-finalizar");
+
+
+
+btnFinalizar.addEventListener("click", () => {
+
+    if(carrito.length === 0){
+
+        alert("Tu carrito está vacío");
+
+        return;
+    }
+
+    let mensaje =
+    "Hola, quiero comprar:%0A%0A";
+
+    carrito.forEach((producto) => {
+
+        mensaje +=
+
+        "• " +
+
+        producto.nombre +
+
+        " - S/. " +
+
+        producto.precio +
+
+        "%0A";
+    });
+
+    mensaje +=
+
+    "%0ATotal: " +
+
+    totalPrecio.innerText;
+
+    window.open(
+
+        "https://wa.me/51920136400?text=" + mensaje,
+
+        "_blank"
+    );
+});
+
+
+
+// INICIAR
+
+actualizarCarrito();
+
+</script>
+</body>
+</html>

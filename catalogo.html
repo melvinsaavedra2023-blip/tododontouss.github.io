@@ -1,0 +1,1191 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo - TODODONTO</title>
+
+
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+    href="css/style.css">
+
+
+
+    <!-- ICONOS -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+
+
+<!-- ====================================== -->
+<!-- HEADER -->
+<!-- ====================================== -->
+
+<header>
+
+    <div class="top-bar"></div>
+
+
+
+    <div class="logo-contenedor">
+
+        <h1>TODODONTO</h1>
+
+
+
+        <!-- CARRITO -->
+
+        <div class="carrito"
+        id="abrir-carrito">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- NAV -->
+
+    <nav>
+
+        <a href="index.html">
+
+            INICIO
+
+        </a>
+
+
+
+        <a href="catalogo.html"
+        class="activo">
+
+            CATÁLOGO
+
+        </a>
+
+
+
+        <a href="nosotros.html">
+
+            NOSOTROS
+
+        </a>
+
+
+
+        <a href="contacto.html">
+
+            CONTACTO
+
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+<!-- ====================================== -->
+<!-- OVERLAY -->
+<!-- ====================================== -->
+
+<div class="overlay"
+id="overlay"></div>
+
+
+
+<!-- ====================================== -->
+<!-- SIDEBAR CARRITO -->
+<!-- ====================================== -->
+
+<div class="sidebar-carrito"
+id="sidebar-carrito">
+
+
+
+    <!-- TOP -->
+
+    <div class="top-carrito">
+
+        <h2>
+
+            Tu carrito
+
+        </h2>
+
+
+
+        <button id="cerrar-carrito">
+
+            ✕
+
+        </button>
+
+    </div>
+
+
+
+    <!-- PRODUCTOS -->
+
+    <div id="contenedor-carrito"></div>
+
+
+
+    <!-- TOTAL -->
+
+    <div class="total-carrito">
+
+        <h3>
+
+            <span>
+
+                Subtotal
+
+            </span>
+
+
+
+            <span id="total-precio">
+
+                S/. 0
+
+            </span>
+
+        </h3>
+
+
+
+        <button id="btn-finalizar">
+
+            Finalizar compra
+
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- ====================================== -->
+<!-- TITULO -->
+<!-- ====================================== -->
+
+<section class="titulo-catalogo">
+
+    <h2>
+
+        Nuestros Kits Dentales
+
+    </h2>
+
+
+
+    <p>
+
+        Kits completos para estudiantes
+        y profesionales de odontología.
+
+    </p>
+
+</section>
+
+
+
+<!-- ====================================== -->
+<!-- PRODUCTOS -->
+<!-- ====================================== -->
+
+<section class="productos-premium">
+
+
+
+    <!-- 1 -->
+
+    <div class="producto">
+
+        <img src="imagenes/kitbasico.jpg">
+
+
+
+        <h4>
+
+            Kit Básico de Inicio
+
+        </h4>
+
+
+
+        <span class="precio">
+
+            S/. 115
+
+        </span>
+
+
+
+        <button class="btn-ver">
+
+            Ver contenido
+
+            <i class="fa-solid fa-chevron-down"></i>
+
+        </button>
+
+
+
+        <div class="contenido-kit">
+
+            <ul>
+
+                <li>Tipodonto</li>
+
+                <li>Caja metálica</li>
+
+                <li>Espejo dental</li>
+
+                <li>Pinza algodonera</li>
+
+                <li>Explorador dental</li>
+
+            </ul>
+
+        </div>
+
+
+
+        <button class="btn-carrito">
+
+            Agregar al carrito
+
+        </button>
+
+    </div>
+
+
+
+    <!-- 2 -->
+
+    <div class="producto">
+
+        <img src="imagenes/kitdiagnostico.jpg">
+
+
+
+        <h4>
+
+            Kit de Diagnóstico
+
+        </h4>
+
+
+
+        <span class="precio">
+
+            S/. 65
+
+        </span>
+
+
+
+        <button class="btn-ver">
+
+            Ver contenido
+
+            <i class="fa-solid fa-chevron-down"></i>
+
+        </button>
+
+
+
+        <div class="contenido-kit">
+
+            <ul>
+
+                <li>Espejo dental</li>
+
+                <li>Explorador dental</li>
+
+                <li>Pinza algodonera</li>
+
+                <li>Bandeja clínica</li>
+
+            </ul>
+
+        </div>
+
+
+
+        <button class="btn-carrito">
+
+            Agregar al carrito
+
+        </button>
+
+    </div>
+
+
+
+    <!-- 3 -->
+
+    <div class="producto">
+
+        <img src="imagenes/kitbioseguridad.jpg">
+
+
+
+        <h4>
+
+            Kit de Bioseguridad
+
+        </h4>
+
+
+
+        <span class="precio">
+
+            S/. 91
+
+        </span>
+
+
+
+        <button class="btn-ver">
+
+            Ver contenido
+
+            <i class="fa-solid fa-chevron-down"></i>
+
+        </button>
+
+
+
+        <div class="contenido-kit">
+
+            <ul>
+
+                <li>Guantes caja x100</li>
+
+                <li>Mascarillas caja</li>
+
+                <li>Mandil clínico</li>
+
+                <li>Gorro descartable</li>
+
+            </ul>
+
+        </div>
+
+
+
+        <button class="btn-carrito">
+
+            Agregar al carrito
+
+        </button>
+
+    </div>
+
+
+
+    <!-- 4 -->
+
+    <div class="producto">
+
+        <img src="imagenes/kitoperatoria.jpg">
+
+
+
+        <h4>
+
+            Kit de Operatoria Dental
+
+        </h4>
+
+
+
+        <span class="precio">
+
+            S/. 165
+
+        </span>
+
+
+
+        <button class="btn-ver">
+
+            Ver contenido
+
+            <i class="fa-solid fa-chevron-down"></i>
+
+        </button>
+
+
+
+        <div class="contenido-kit">
+
+            <ul>
+
+                <li>Espátula de resina</li>
+
+                <li>Lámpara LED</li>
+
+                <li>2 Resinas compuestas</li>
+
+                <li>Ácido grabador</li>
+
+            </ul>
+
+        </div>
+
+
+
+        <button class="btn-carrito">
+
+            Agregar al carrito
+
+        </button>
+
+    </div>
+
+
+
+    <!-- 5 -->
+
+    <div class="producto">
+
+        <img src="imagenes/kitendodoncia.jpg">
+
+
+
+        <h4>
+
+            Kit de Endodoncia
+
+        </h4>
+
+
+
+        <span class="precio">
+
+            S/. 107
+
+        </span>
+
+
+
+        <button class="btn-ver">
+
+            Ver contenido
+
+            <i class="fa-solid fa-chevron-down"></i>
+
+        </button>
+
+
+
+        <div class="contenido-kit">
+
+            <ul>
+
+                <li>Limas K</li>
+
+                <li>Regla endodóntica</li>
+
+                <li>Espaciadores</li>
+
+                <li>Conos de gutapercha</li>
+
+            </ul>
+
+        </div>
+
+
+
+        <button class="btn-carrito">
+
+            Agregar al carrito
+
+        </button>
+
+    </div>
+
+
+
+    <!-- 6 -->
+
+    <div class="producto">
+
+        <img src="imagenes/kitperiodoncia.jpg">
+
+
+
+        <h4>
+
+            Kit de Periodoncia
+
+        </h4>
+
+
+
+        <span class="precio">
+
+            S/. 125
+
+        </span>
+
+
+
+        <button class="btn-ver">
+
+            Ver contenido
+
+            <i class="fa-solid fa-chevron-down"></i>
+
+        </button>
+
+
+
+        <div class="contenido-kit">
+
+            <ul>
+
+                <li>2 Curetas Gracey</li>
+
+                <li>Sonda periodontal</li>
+
+                <li>Piedra Arkansas</li>
+
+            </ul>
+
+        </div>
+
+
+
+        <button class="btn-carrito">
+
+            Agregar al carrito
+
+        </button>
+
+    </div>
+
+
+
+    <!-- 7 -->
+
+    <div class="producto">
+
+        <img src="imagenes/kitprotesis.jpg">
+
+
+
+        <h4>
+
+            Kit de Prótesis
+
+        </h4>
+
+
+
+        <span class="precio">
+
+            S/. 78
+
+        </span>
+
+
+
+        <button class="btn-ver">
+
+            Ver contenido
+
+            <i class="fa-solid fa-chevron-down"></i>
+
+        </button>
+
+
+
+        <div class="contenido-kit">
+
+            <ul>
+
+                <li>Espátula para yeso</li>
+
+                <li>Taza de goma</li>
+
+                <li>Yeso dental</li>
+
+                <li>2 Ceras base</li>
+
+            </ul>
+
+        </div>
+
+
+
+        <button class="btn-carrito">
+
+            Agregar al carrito
+
+        </button>
+
+    </div>
+
+
+
+    <!-- 8 -->
+
+    <div class="producto">
+
+        <img src="imagenes/kitortodoncia.jpg">
+
+
+
+        <h4>
+
+            Kit de Ortodoncia
+
+        </h4>
+
+
+
+        <span class="precio">
+
+            S/. 117
+
+        </span>
+
+
+
+        <button class="btn-ver">
+
+            Ver contenido
+
+            <i class="fa-solid fa-chevron-down"></i>
+
+        </button>
+
+
+
+        <div class="contenido-kit">
+
+            <ul>
+
+                <li>Pinza Weingart</li>
+
+                <li>2 Arcos de ortodoncia</li>
+
+                <li>2 Ligaduras</li>
+
+            </ul>
+
+        </div>
+
+
+
+        <button class="btn-carrito">
+
+            Agregar al carrito
+
+        </button>
+
+    </div>
+
+
+
+    <!-- 9 -->
+
+    <div class="producto">
+
+        <img src="imagenes/kitradiologia.jpg">
+
+
+
+        <h4>
+
+            Kit de Radiología
+
+        </h4>
+
+
+
+        <span class="precio">
+
+            S/. 215
+
+        </span>
+
+
+
+        <button class="btn-ver">
+
+            Ver contenido
+
+            <i class="fa-solid fa-chevron-down"></i>
+
+        </button>
+
+
+
+        <div class="contenido-kit">
+
+            <ul>
+
+                <li>Posicionador radiográfico</li>
+
+                <li>Películas radiográficas</li>
+
+                <li>Mandil plomado</li>
+
+            </ul>
+
+        </div>
+
+
+
+        <button class="btn-carrito">
+
+            Agregar al carrito
+
+        </button>
+
+    </div>
+
+
+
+    <!-- 10 -->
+
+    <div class="producto">
+
+        <img src="imagenes/kitclinico.jpg">
+
+
+
+        <h4>
+
+            Kit Clínico Avanzado
+
+        </h4>
+
+
+
+        <span class="precio">
+
+            S/. 700
+
+        </span>
+
+
+
+        <button class="btn-ver">
+
+            Ver contenido
+
+            <i class="fa-solid fa-chevron-down"></i>
+
+        </button>
+
+
+
+        <div class="contenido-kit">
+
+            <ul>
+
+                <li>Turbina dental</li>
+
+                <li>Micromotor</li>
+
+                <li>Contraángulo</li>
+
+                <li>Pieza de mano</li>
+
+            </ul>
+
+        </div>
+
+
+
+        <button class="btn-carrito">
+
+            Agregar al carrito
+
+        </button>
+
+    </div>
+
+
+
+</section>
+
+
+
+<!-- ====================================== -->
+<!-- SCRIPT -->
+<!-- ====================================== -->
+
+<script>
+
+
+
+// CARRITO
+
+const abrirCarrito =
+document.getElementById("abrir-carrito");
+
+
+
+const sidebarCarrito =
+document.getElementById("sidebar-carrito");
+
+
+
+const cerrarCarrito =
+document.getElementById("cerrar-carrito");
+
+
+
+const overlay =
+document.getElementById("overlay");
+
+
+
+const contenedorCarrito =
+document.getElementById("contenedor-carrito");
+
+
+
+const totalPrecio =
+document.getElementById("total-precio");
+
+
+
+// ABRIR
+
+abrirCarrito.addEventListener("click", () => {
+
+    sidebarCarrito.classList.add("activo");
+
+    overlay.classList.add("activo");
+});
+
+
+
+// CERRAR
+
+cerrarCarrito.addEventListener("click", () => {
+
+    sidebarCarrito.classList.remove("activo");
+
+    overlay.classList.remove("activo");
+});
+
+
+
+// OVERLAY
+
+overlay.addEventListener("click", () => {
+
+    sidebarCarrito.classList.remove("activo");
+
+    overlay.classList.remove("activo");
+});
+
+
+
+// DESPLEGAR
+
+const botonesVer =
+document.querySelectorAll(".btn-ver");
+
+
+
+botonesVer.forEach((boton) => {
+
+    boton.addEventListener("click", () => {
+
+        const contenido =
+        boton.nextElementSibling;
+
+
+
+        contenido.classList.toggle("activo");
+    });
+});
+
+
+
+// LOCAL STORAGE
+
+let carrito =
+JSON.parse(localStorage.getItem("carrito")) || [];
+
+
+
+// CONTADOR
+
+const numeroCarrito =
+document.createElement("span");
+
+
+
+numeroCarrito.classList.add("contador-carrito");
+
+
+
+abrirCarrito.appendChild(numeroCarrito);
+
+
+
+// ACTUALIZAR
+
+function actualizarCarrito(){
+
+
+
+    contenedorCarrito.innerHTML = "";
+
+
+
+    let total = 0;
+
+
+
+    numeroCarrito.innerText =
+    carrito.length;
+
+
+
+    carrito.forEach((producto, index) => {
+
+
+
+        total += producto.precio;
+
+
+
+        const item =
+        document.createElement("div");
+
+
+
+        item.classList.add("item-carrito");
+
+
+
+        item.innerHTML = `
+
+            <img src="${producto.imagen}">
+
+            <div class="info-item">
+
+                <h4>${producto.nombre}</h4>
+
+                <p>S/. ${producto.precio}</p>
+
+            </div>
+
+            <button class="eliminar"
+            onclick="eliminarProducto(${index})">
+
+                <i class="fa-solid fa-trash"></i>
+
+            </button>
+
+        `;
+
+
+
+        contenedorCarrito.appendChild(item);
+    });
+
+
+
+    totalPrecio.innerText =
+    "S/. " + total;
+}
+
+
+
+// ELIMINAR
+
+function eliminarProducto(index){
+
+
+
+    carrito.splice(index, 1);
+
+
+
+    localStorage.setItem(
+
+        "carrito",
+
+        JSON.stringify(carrito)
+    );
+
+
+
+    actualizarCarrito();
+}
+
+
+
+// AGREGAR
+
+const botonesCarrito =
+document.querySelectorAll(".btn-carrito");
+
+
+
+botonesCarrito.forEach((boton) => {
+
+    boton.addEventListener("click", () => {
+
+
+
+        const producto =
+        boton.closest(".producto");
+
+
+
+        const nombre =
+        producto.querySelector("h4").innerText;
+
+
+
+        const precioTexto =
+        producto.querySelector(".precio").innerText;
+
+
+
+        const precio =
+        parseFloat(
+
+            precioTexto.replace("S/.","")
+        );
+
+
+
+        const imagen =
+        producto.querySelector("img").src;
+
+
+
+        carrito.push({
+
+            nombre,
+
+            precio,
+
+            imagen
+        });
+
+
+
+        localStorage.setItem(
+
+            "carrito",
+
+            JSON.stringify(carrito)
+        );
+
+
+
+        actualizarCarrito();
+
+
+
+        sidebarCarrito.classList.add("activo");
+
+        overlay.classList.add("activo");
+    });
+});
+
+
+
+// FINALIZAR
+
+const btnFinalizar =
+document.getElementById("btn-finalizar");
+
+
+
+btnFinalizar.addEventListener("click", () => {
+
+
+
+    if(carrito.length === 0){
+
+        alert("Tu carrito está vacío");
+
+        return;
+    }
+
+
+
+    let mensaje =
+    "Hola, quiero comprar:%0A%0A";
+
+
+
+    carrito.forEach((producto) => {
+
+        mensaje +=
+
+        "• " +
+
+        producto.nombre +
+
+        " - S/. " +
+
+        producto.precio +
+
+        "%0A";
+    });
+
+
+
+    mensaje +=
+
+    "%0ATotal: " +
+
+    totalPrecio.innerText;
+
+
+
+    window.open(
+
+        "https://wa.me/51920136400?text=" + mensaje,
+
+        "_blank"
+    );
+});
+
+
+
+// INICIAR
+
+actualizarCarrito();
+
+
+
+</script>
+
+</body>
+</html>
